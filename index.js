@@ -1,2 +1,2 @@
 console.log('Hello, World!');
-nas 
+console.log('This is the index.js file.');
